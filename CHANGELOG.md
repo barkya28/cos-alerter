@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Use temporary configuration files in the remaining daemon tests (#112)
 - Fixed a rarely failing unit test caused by daemon tests leaving background threads running (#108)
 - Tightened type hints on `Config.data` and `deep_update()`, and `Config.reload()` now rejects config files that are not YAML mappings
 
